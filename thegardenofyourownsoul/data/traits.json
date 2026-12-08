@@ -1,0 +1,377 @@
+[
+  {
+    "id": "sociability",
+    "domain": "extraversion",
+    "domainLabel": "外向性",
+    "label": "社交性",
+    "english": "Sociability",
+    "description": "对社会交往的偏好",
+    "personality": "联结者",
+    "plant": "绣球",
+    "copy": "单独的一朵花并不起眼，无数朵花却能共同构成一片盛大的风景。你在与他人的相遇中舒展自己，也在不同生命的交汇之处，感受世界的辽阔。",
+    "asset": "assets/plants/01-sociability.webp",
+    "sourceFile": "01绣球(6).webp",
+    "width": 524,
+    "height": 621,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q11",
+      "Q31",
+      "Q41"
+    ]
+  },
+  {
+    "id": "assertiveness",
+    "domain": "extraversion",
+    "domainLabel": "外向性",
+    "label": "果断性",
+    "english": "Assertiveness",
+    "description": "表达观点、主导与影响他人",
+    "personality": "主导者",
+    "plant": "剑兰",
+    "copy": "你拥有剑一般挺立的叶片，也拥有向上生长的意志。当众人仍在等待风的方向，你已经为自己选择了道路。你并非总要走在最前面，只是不愿将方向完全交给命运。",
+    "asset": "assets/plants/02-assertiveness.webp",
+    "sourceFile": "02剑兰(6).webp",
+    "width": 363,
+    "height": 625,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q16",
+      "Q22",
+      "Q38"
+    ]
+  },
+  {
+    "id": "energy_level",
+    "domain": "extraversion",
+    "domainLabel": "外向性",
+    "label": "活力水平",
+    "english": "Energy Level",
+    "description": "热情、精力与活跃程度",
+    "personality": "活力者",
+    "plant": "向日葵",
+    "copy": "仿佛身体里居住着一轮小小的太阳，你总有尚未释放的热量与生长的愿望。世界对你而言不是一幅静止的画，而是一场值得亲身参与的盛宴。",
+    "asset": "assets/plants/03-energy_level.webp",
+    "sourceFile": "03向日葵(7).webp",
+    "width": 1180,
+    "height": 1333,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q04",
+      "Q10",
+      "Q27"
+    ]
+  },
+  {
+    "id": "compassion",
+    "domain": "agreeableness",
+    "domainLabel": "宜人性",
+    "label": "同情心",
+    "english": "Compassion",
+    "description": "关心与理解他人",
+    "personality": "关怀者",
+    "plant": "橙花马利筋",
+    "copy": "你的枝叶是另一种生命的栖身之所，花朵是远行者短暂的补给。你能够听见那些未被说出口的痛苦，也愿意在自己的世界里，为其他生命留下一席之地。",
+    "asset": "assets/plants/04-compassion.webp",
+    "sourceFile": "04橙花马利筋(6).webp",
+    "width": 586,
+    "height": 646,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q07",
+      "Q26",
+      "Q42"
+    ]
+  },
+  {
+    "id": "respectfulness",
+    "domain": "agreeableness",
+    "domainLabel": "宜人性",
+    "label": "尊重性",
+    "english": "Respectfulness",
+    "description": "尊重他人、避免敌对与冒犯",
+    "personality": "谦和者",
+    "plant": "麦仙翁",
+    "copy": "你在原野中保留自己的姿态，也允许其他生命以不同的方式生长。你并不需要所有花朵朝向同一个方向，因为在你眼中，差异本就是世界的一部分。",
+    "asset": "assets/plants/05-respectfulness.webp",
+    "sourceFile": "05麦仙翁(6).webp",
+    "width": 486,
+    "height": 565,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q12",
+      "Q23",
+      "Q32"
+    ]
+  },
+  {
+    "id": "trust",
+    "domain": "agreeableness",
+    "domainLabel": "宜人性",
+    "label": "信任",
+    "english": "Trust",
+    "description": "对他人善意和可靠性的信任",
+    "personality": "信赖者",
+    "plant": "香雪兰",
+    "copy": "你将芬芳交给风，却不追问风将把它带往何处。面对尚未认识的世界，你愿意为善意保留一种可能，也愿意相信，有些相遇并不需要隐藏的理由。",
+    "asset": "assets/plants/06-trust.webp",
+    "sourceFile": "06香雪兰(6).webp",
+    "width": 466,
+    "height": 562,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q02",
+      "Q19",
+      "Q39"
+    ]
+  },
+  {
+    "id": "organization",
+    "domain": "conscientiousness",
+    "domainLabel": "尽责性",
+    "label": "条理性",
+    "english": "Organization",
+    "description": "秩序、规划与组织",
+    "personality": "秩序者",
+    "plant": "重瓣山茶花",
+    "copy": "一层花瓣承接着另一层花瓣，在繁复之中形成安静的秩序。你习惯为纷杂的事物寻找位置，在混沌中建立自己的结构，让世界成为一个可以理解、可以安放的地方。",
+    "asset": "assets/plants/07-organization.webp",
+    "sourceFile": "07重瓣山茶花(6).webp",
+    "width": 549,
+    "height": 608,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q01",
+      "Q24",
+      "Q37"
+    ]
+  },
+  {
+    "id": "productiveness",
+    "domain": "conscientiousness",
+    "domainLabel": "尽责性",
+    "label": "效率性",
+    "english": "Productiveness",
+    "description": "勤勉、坚持与任务完成",
+    "personality": "实干者",
+    "plant": "亚麻",
+    "copy": "细小的纤维经过漫长的编织，终能成为完整的布匹。你相信微小行动的累积，也愿意在无人注视的时刻继续手中的工作。许多看似遥远的事物，在你的耕耘中逐渐拥有了形状。",
+    "asset": "assets/plants/08-productiveness.webp",
+    "sourceFile": "08亚麻(6).webp",
+    "width": 464,
+    "height": 620,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q06",
+      "Q29",
+      "Q43"
+    ]
+  },
+  {
+    "id": "responsibility",
+    "domain": "conscientiousness",
+    "domainLabel": "尽责性",
+    "label": "责任感",
+    "english": "Responsibility",
+    "description": "可靠性、承诺与责任",
+    "personality": "守诺者",
+    "plant": "桂竹香",
+    "copy": "即使生长于古老石墙的缝隙，你依然守着自己的根系。对你而言，承诺并非一阵随风而逝的声音，而是一枚已经埋入土地的种子，在无人见证的日子里，也值得被认真照料。",
+    "asset": "assets/plants/09-responsibility.webp",
+    "sourceFile": "09桂竹香(6).webp",
+    "width": 494,
+    "height": 625,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q15",
+      "Q20",
+      "Q35"
+    ]
+  },
+  {
+    "id": "anxiety",
+    "domain": "negative_emotionality",
+    "domainLabel": "神经质",
+    "label": "焦虑",
+    "english": "Anxiety",
+    "description": "担忧、紧张与恐惧倾向",
+    "personality": "警觉者",
+    "plant": "含羞草",
+    "copy": "风尚未抵达，你的叶片仿佛已经感知到它的来临。你容易察觉未知之中的不确定，也常常为尚未发生的事情预留心绪。有时，你需要一段足够安静的时间，才能让收拢的叶片重新舒展。",
+    "asset": "assets/plants/10-anxiety.webp",
+    "sourceFile": "10含羞草(6).webp",
+    "width": 560,
+    "height": 608,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q05",
+      "Q09",
+      "Q17"
+    ]
+  },
+  {
+    "id": "depression",
+    "domain": "negative_emotionality",
+    "domainLabel": "神经质",
+    "label": "抑郁倾向",
+    "english": "Depression",
+    "description": "悲伤、低落等情绪倾向",
+    "personality": "低回者",
+    "plant": "铁筷子",
+    "copy": "你的花期落在寒冷的季节，花朵微微低垂，仿佛承载着一些难以言说的心绪。悲伤有时会在你的世界里停留得更久，但冬天并不是你生命的全部，也不是你唯一能够生长的季节。",
+    "asset": "assets/plants/11-depression.webp",
+    "sourceFile": "11铁筷子(6).webp",
+    "width": 546,
+    "height": 630,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q25",
+      "Q34",
+      "Q44"
+    ]
+  },
+  {
+    "id": "emotional_volatility",
+    "domain": "negative_emotionality",
+    "domainLabel": "神经质",
+    "label": "情绪波动",
+    "english": "Emotional Volatility",
+    "description": "情绪变化及反应强度",
+    "personality": "易感者",
+    "plant": "酢浆草",
+    "copy": "你的叶片随着光线舒展与收拢，如同一片拥有潮汐的海。外界的变化容易在你的内心激起涟漪，欢喜与忧愁也常常更替着到访。那些起伏是你生命的一部分，却不能定义你的全部。",
+    "asset": "assets/plants/12-emotional_volatility.webp",
+    "sourceFile": "12酢浆草(6).webp",
+    "width": 576,
+    "height": 631,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q14",
+      "Q28",
+      "Q40"
+    ]
+  },
+  {
+    "id": "intellectual_curiosity",
+    "domain": "open_mindedness",
+    "domainLabel": "开放性",
+    "label": "求知欲",
+    "english": "Intellectual Curiosity",
+    "description": "对知识和复杂思想的兴趣",
+    "personality": "探索者",
+    "plant": "蒲公英",
+    "copy": "你总想知道风的另一端是什么，山丘之外又存在着怎样的世界。每一个答案都可能成为新的起点，每一个未知都可能是一扇尚未开启的门。你的种子从不只属于眼前的土地。",
+    "asset": "assets/plants/13-intellectual_curiosity.webp",
+    "sourceFile": "13蒲公英(6).webp",
+    "width": 542,
+    "height": 636,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q03",
+      "Q13",
+      "Q33"
+    ]
+  },
+  {
+    "id": "aesthetic_sensitivity",
+    "domain": "open_mindedness",
+    "domainLabel": "开放性",
+    "label": "审美敏感性",
+    "english": "Aesthetic Sensitivity",
+    "description": "对艺术、美感的感受力",
+    "personality": "欣赏者",
+    "plant": "鸢尾",
+    "copy": "你能从寻常的光影中拾起色彩，从无声的事物里听见韵律。那些被匆匆经过的细节，在你的眼中拥有自己的形状与意义。世界不只是一处需要抵达的地方，也是一件值得久久凝望的艺术品。",
+    "asset": "assets/plants/14-aesthetic_sensitivity.webp",
+    "sourceFile": "14鸢尾(6).webp",
+    "width": 581,
+    "height": 625,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q08",
+      "Q21",
+      "Q45"
+    ]
+  },
+  {
+    "id": "creative_imagination",
+    "domain": "open_mindedness",
+    "domainLabel": "开放性",
+    "label": "创造性想象",
+    "english": "Creative Imagination",
+    "description": "想象、创意与新颖思维",
+    "personality": "想象者",
+    "plant": "月光花",
+    "copy": "当白昼逐渐隐去，你才开始绽放。现实的边界并不是想象的终点，你能够在空白之中构筑新的世界，在尚未发生的事物中发现无限的可能。你让那些原本不存在的东西，第一次拥有了生命的轮廓。",
+    "asset": "assets/plants/15-creative_imagination.webp",
+    "sourceFile": "15月光花(6).webp",
+    "width": 574,
+    "height": 644,
+    "alpha": true,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "questionIds": [
+      "Q18",
+      "Q30",
+      "Q36"
+    ]
+  }
+]
